@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My E-Commerce Store</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        header, footer {
+            background-color: #00ffff;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        nav ul {
+            list-style: none;
+            background-color: #394346;
+            padding: 10px;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        main {
+            display: flex;
+            padding: 20px;
+        }
+        section {
+            flex: 3;
+        }
+        aside {
+            flex: 1;
+            background-color: #00eeff;
+            padding: 15px;
+            margin-left: 20px;
+        }
+        article {
+            border: 1px solid #000000;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        table, th, td {
+            border: 1px solid #030303;
+        }
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+        figure {
+            text-align: center;
+        }
+        figcaption {
+            font-size: 14px;
+            color: #000000;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Online Shopping Store</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#table">Price List</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<section id="products">
+    <h2>Available Products</h2>
+
+    <!-- Product with Image -->
+    <article>
+        <h3>Bluetooth speaker</h3>
+
+        <figure>
+            <img src="blue1.jpg" alt="Bluetooth Speaker">
+            <figcaption>Bluetooth Speaker</figcaption>
+        </figure>
+
+        <p>Price: ₹2,499</p>
+        <p>Waterproof portable speaker with deep bass.</p>
+    </article>
+
+    <article>
+        <h3>Smart Watch</h3>
+        <figure>
+            <img src="watch1.jpg" alt="Smart Watch">
+            <figcaption>Smart Watch</figcaption>
+        </figure>
+
+        <p>Price: ₹3,999</p>
+        <p>Fitness tracking with heart rate and sleep monitor.</p>
+    </article>
+
+    <!-- Product Table -->
+    <h2 id="table">Product Price Table</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Product Name</th>
+                <th>Category</th>
+                <th>Price (₹)</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Bluetooth Speaker</td>
+                <td>Electronics</td>
+                <td>2,999</td>
+            </tr>
+            <tr>
+                <td>Smart Watch</td>
+                <td>Wearables</td>
+                <td>3,999</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <th colspan="2">Total Products</th>
+                <th>2</th>
+            </tr>
+        </tfoot>
+    </table>
+
+</section>
+
+<!-- Aside Section -->
+<aside>
+    <h3>Special Offers</h3>
+    <p>🎉 Flat 20% OFF on Electronics</p>
+    <p>🚚 Free Delivery on orders above ₹3,000</p>
+    <p>🔥 Limited Time Deal!</p>
+</aside>
+
+</main>
+
+<footer id="contact">
+    <p>© 2026 Online Shopping Store</p>
+</footer>
+
+</body>
+</html>
